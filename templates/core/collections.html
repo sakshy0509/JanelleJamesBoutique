@@ -1,0 +1,154 @@
+
+{% extends 'core/base.html' %}
+
+{% block title %}Collections | Janelle James Boutique{% endblock %}
+
+{% block content %}
+
+<section class="collections-section">
+
+    <h1>Our Collections</h1>
+
+    <p>
+        Explore the latest fashion collections at
+        Janelle James Boutique.
+    </p>
+
+    <div class="collection-container">
+
+        <div class="collection-card">
+            <h2>Women's Fashion</h2>
+            <p>
+                Discover elegant and beautiful outfits
+                for every occasion.
+            </p>
+            <a href="/products/">Explore Products</a>
+        </div>
+
+        <div class="collection-card">
+            <h2>Casual Wear</h2>
+            <p>
+                Find comfortable and stylish outfits
+                for everyday fashion.
+            </p>
+            <a href="/products/">Explore Products</a>
+        </div>
+
+        <div class="collection-card">
+            <h2>Party Wear</h2>
+            <p>
+                Make every special occasion memorable
+                with our fashionable styles.
+            </p>
+            <a href="/products/">Explore Products</a>
+        </div>
+
+        <div class="collection-card">
+            <h2>Accessories</h2>
+            <p>
+                Complete your look with beautiful
+                fashion accessories.
+            </p>
+            <a href="/products/">Explore Products</a>
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}
+
+```css
+/* Header Links */
+header h1 a {
+    color: white;
+    text-decoration: none;
+}
+
+header > div a {
+    color: white;
+    text-decoration: none;
+}
+
+header form {
+    margin: 15px 0;
+}
+
+header input {
+    padding: 8px;
+    width: 200px;
+}
+
+header button {
+    padding: 8px 15px;
+    background-color: #f4dce5;
+    border: none;
+    cursor: pointer;
+}
+
+/* Collections Page */
+.collections-section {
+    padding: 60px 30px;
+    text-align: center;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.collections-section h1 {
+    color: #5c263b;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.collections-section > p {
+    margin-bottom: 35px;
+    font-size: 18px;
+}
+
+.collection-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.collection-card {
+    background-color: #f4dce5;
+    padding: 35px 20px;
+    border-radius: 10px;
+    border: 1px solid #e5bdcb;
+}
+
+.collection-card h2 {
+    color: #5c263b;
+    margin-bottom: 15px;
+}
+
+.collection-card p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.collection-card a {
+    display: inline-block;
+    background-color: #5c263b;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.collection-card a:hover {
+    background-color: #873d5a;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .collection-container {
+        grid-template-columns: 1fr;
+    }
+
+    .collections-section {
+        padding: 35px 15px;
+    }
+}
+```

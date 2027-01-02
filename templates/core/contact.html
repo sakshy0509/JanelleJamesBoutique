@@ -1,0 +1,86 @@
+
+{% extends 'core/base.html' %}
+
+{% block title %}Contact Us | Janelle James Boutique{% endblock %}
+
+{% block content %}
+
+<section class="contact-section">
+
+    <h1>Contact Us</h1>
+
+    <p>
+        We would love to hear from you!
+        Contact Janelle James Boutique for any questions
+        or assistance.
+    </p>
+
+    <div class="contact-container">
+
+        <div class="contact-details">
+
+            <h2>Get In Touch</h2>
+
+            <p><strong>Boutique Name:</strong>
+                Janelle James Boutique
+            </p>
+
+            <p><strong>Email:</strong>
+                info@janellejamesboutique.com
+            </p>
+
+            <p><strong>Phone:</strong>
+                +91 XXXXX XXXXX
+            </p>
+
+            <p><strong>Address:</strong>
+                Visit our boutique for a wonderful shopping experience.
+            </p>
+
+            <p><strong>Business Hours:</strong>
+                Monday - Saturday, 10:00 AM - 7:00 PM
+            </p>
+
+        </div>
+
+        <div class="contact-form">
+
+            <h2>Send Us a Message</h2>
+            {% if success %}
+    <p style="color: green; font-weight: bold;">
+        Your message has been submitted successfully!
+    </p>
+{% endif %}
+
+            <form method="post">
+
+                {% csrf_token %}
+
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your name" required>
+
+                <label for="email">Your Email</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email" required>
+
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject"
+                       placeholder="Enter subject" required>
+
+                <label for="message">Your Message</label>
+                <textarea id="message" name="message"
+                          placeholder="Write your message"
+                          rows="5" required></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

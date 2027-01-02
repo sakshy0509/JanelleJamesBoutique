@@ -1,0 +1,65 @@
+
+{% extends 'core/base.html' %}
+
+{% block title %}Styling Services | Janelle James Boutique{% endblock %}
+
+{% block content %}
+
+<section class="styling-section">
+
+    <h1>Our Styling Services</h1>
+
+    <p>
+        Discover your personal style with Janelle James Boutique.
+        We help you look confident, beautiful and elegant.
+    </p>
+
+    <div class="styling-container">
+
+        <div class="styling-card">
+            <h2>Personal Styling</h2>
+            <p>
+                Get personalized fashion suggestions based
+                on your personality and preferences.
+            </p>
+        </div>
+
+        <div class="styling-card">
+            <h2>Occasion Styling</h2>
+            <p>
+                Find the perfect outfit for parties,
+                weddings and special occasions.
+            </p>
+        </div>
+
+        <div class="styling-card">
+            <h2>Wardrobe Consultation</h2>
+            <p>
+                Organize your wardrobe and discover
+                new ways to style your existing outfits.
+            </p>
+        </div>
+
+        <div class="styling-card">
+            <h2>Fashion Guidance</h2>
+            <p>
+                Receive fashion tips and recommendations
+                to improve your everyday look.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="styling-contact">
+        <h2>Ready to Discover Your Style?</h2>
+
+        <p>
+            Contact us to learn more about our styling services.
+        </p>
+
+        <a href="{% url 'contact' %}">Contact Us</a>
+    </div>
+
+</section>
+
+{% endblock %}

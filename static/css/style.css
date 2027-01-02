@@ -88,3 +88,38 @@ footer {
         font-size: 27px;
     }
 }
+
+/* Header link styling */
+header a {
+    color: white;
+    text-decoration: none;
+}
+
+header a:hover {
+    color: #f5c6d6;
+}
+
+/* Mobile responsive header */
+@media (max-width: 600px) {
+
+    header {
+        padding: 20px 10px;
+    }
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    header nav a {
+        margin: 8px;
+        display: inline-block;
+    }
+
+    header form {
+        margin-top: 15px;
+    }
+
+    header input {
+        max-width: 65%;
+    }
+}

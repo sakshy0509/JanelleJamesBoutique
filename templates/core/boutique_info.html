@@ -1,0 +1,50 @@
+```html
+{% extends 'core/base.html' %}
+
+{% block title %}Boutique Information | Janelle James Boutique{% endblock %}
+
+{% block content %}
+
+<section class="page-section">
+    <h1>Boutique Information</h1>
+
+    <p>Welcome to Janelle James Boutique.</p>
+
+    <p>
+        We believe in elegance, beauty and style.
+        Our boutique offers a beautiful collection of
+        fashion products for every occasion.
+    </p>
+
+    <h2>Our Boutique</h2>
+
+    <p>
+        Discover stylish clothing, accessories and
+        fashion collections at Janelle James Boutique.
+    </p>
+
+    <h2>Our Services</h2>
+
+    <ul>
+        <li>Women's Fashion</li>
+        <li>Casual Wear</li>
+        <li>Party Wear</li>
+        <li>Fashion Accessories</li>
+        <li>Personal Styling Services</li>
+    </ul>
+
+    <h2>Explore More</h2>
+
+    <p>
+        Visit our <a href="{% url 'collections' %}">Collections</a>
+        to explore our products.
+    </p>
+
+    <p>
+        For styling assistance, visit our
+        <a href="{% url 'styling_services' %}">Styling Services</a> page.
+    </p>
+</section>
+
+{% endblock %}
+```
